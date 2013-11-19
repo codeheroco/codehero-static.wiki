@@ -8,3 +8,5 @@ cp $(bundle show bootstrap-sass)/vendor/assets/stylesheets/bootstrap/* \
 ```
 
 Por último debemos tener en cuenta de borrar el archivo `_assets/stylesheets/bootstrap/bootstrap.scss`.
+
+Antes de realizar el **commit** revisar los cambios que se están haciendo ***meticulosamente*** ya que no deseamos tener un desastre por hacer las vainas a los "coñazos".
