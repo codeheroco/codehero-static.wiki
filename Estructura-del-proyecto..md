@@ -108,7 +108,7 @@ tree .
 │   ├── 2013-06-03-ruby-desde-cero-instalacion-configuracion.markdown
 |   ├── ...
 ├── _site
-│   ├── ***El blog estático auto generado.***
+│   ├── # El blog estático auto generado.
 ├── author
 │   └── albertogg.html
 ├── autores.html
