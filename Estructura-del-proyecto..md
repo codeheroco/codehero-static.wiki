@@ -1,10 +1,10 @@
 ```sh
 tree .
 .
-├── Gemfile
-├── Gemfile.lock
+├── Gemfile # Archivo para el manejo de dependencias del blog.
+├── Gemfile.lock # No tocar!
 ├── README.md
-├── Rakefile
+├── Rakefile # Archivo de scripts
 ├── _assets
 │   ├── images
 │   │   ├── django-desde-cero-icono.png
@@ -88,12 +88,12 @@ tree .
 │       │   └── _wells.scss
 │       ├── styles.css
 │       └── styles.scss
-├── _config.yml
-├── _data
+├── _config.yml # Archivo de configuración principal del proyecto.
+├── _data # Carpeta con información sobre autores y series.
 │   ├── autores.yml
 │   └── series.yml
-├── _drafts
-├── _includes
+├── _drafts # Carpeta para visualizar los "borradores" de los posts.
+├── _includes # Archivos parciales incluidos en ciertas vistas.
 │   ├── disqus.html
 │   ├── page-footer.html
 │   ├── page-header.html
@@ -109,23 +109,23 @@ tree .
 |   ├── ...
 ├── _site
 │   ├── # El blog estático auto generado.
-├── author
+├── author # Páginas individuales por autor (información y posts).
 │   └── albertogg.html
-├── autores.html
-├── como-lo-hago.html
-├── cursos.html
+├── autores.html # Vista de todos los autores del blog.
+├── como-lo-hago.html # Vista de la sección cómo lo hago.
+├── cursos.html # Vista de los cursos disponibles.
 ├── esenciales.md
-├── feed.xml
+├── feed.xml # Archivo para el RSS.
 ├── fonts
 │   └── bootstrap
 │       ├── glyphicons-halflings-regular.eot
 │       ├── glyphicons-halflings-regular.svg
 │       ├── glyphicons-halflings-regular.ttf
 │       └── glyphicons-halflings-regular.woff
-├── index.html
-├── noticias.html
+├── index.html # Página principal del blog.
+├── noticias.html # Vista de la sección de noticias.
 ├── politica-de-privacidad.md
-├── series
+├── series # Vista de las series particulares del blog.
 │   ├── git-desde-cero.html
 │   └── index.html
 ├── sobre-nosotros.md
