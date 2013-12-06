@@ -3,10 +3,7 @@ Bootstrap-sass se encuentra como un `gem` en el proyecto, y está dentro del arc
 Una vez que se hayan actualizado los archivos locales de la gema solo debemos correr el siguiente comando:
 
 ```sh
-cp $(bundle show bootstrap-sass)/vendor/assets/stylesheets/bootstrap/* \
-   _assets/stylesheets/bootstrap
+$ rake update_tb
 ```
 
-Por último debemos tener en cuenta de borrar el archivo `_assets/stylesheets/bootstrap/bootstrap.scss`.
-
-Antes de realizar el **commit** revisar los cambios que se están haciendo ***meticulosamente*** ya que no deseamos tener un desastre por hacer las vainas a los "coñazos".
+> Antes de realizar el **commit** revisar los cambios que se están haciendo ***meticulosamente*** ya que no deseamos tener un desastre por hacer las vainas a los "coñazos".
