@@ -6,6 +6,6 @@ En pocas palabras.
 * (en “master”) `git merge --no-ff <feature-branch>` para agregar un feature a master.
 
 Si un “feature branch” contiene solo 1 commit, evitar el merge y realizar:
-* (on “master”) `git cherry-pick <feature-branch>`
+* (en “master”) `git cherry-pick <feature-branch>`
 
 [Referencia](http://mislav.uniqpath.com/2013/02/merge-vs-rebase/)
