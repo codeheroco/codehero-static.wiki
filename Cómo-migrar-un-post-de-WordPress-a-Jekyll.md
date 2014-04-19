@@ -111,7 +111,11 @@ Para la sección de contenido se deben realizar los siguientes cambios:
 
 **Tomen en cuenta que para poder mostrarlo aquí los 3 backticks estan separados por un espacio, deben ponerlos juntos**
 
-* Cambiar las fotos de código por bloques de código.
+* Revisar que el código no tiene caracteres malos que se pudieron traer de wordpress como `&lt;` y `&gt;` que los suele convertir de los `<` y `>`.
+
+* Cambiar **TODAS** las fotos de código por bloques de código.
+
+* Cambiar **TODAS** las fotos de tablas a su equivalente en markdown.
 
 * En la mitad del post deben poner le cuadro de publicidad agregando solo esto `{% include middle-post-ad.html %}` (ya al crear nuevos posts con jekyll nos incluye esto).
 
