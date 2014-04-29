@@ -7,7 +7,7 @@
 
 ### Como subir (push) a commits a un feature branch
 
-- Antes de hacer push para subir los cambios a un "feature branch" (exista o no) se debería ajustar el historial de cambios (commits) antes de subirlos haciendo: `git rebase -i @{u}` si la versión de git menor a 1.7.6 o `git rebase -i` con una posterior.
-- Luego de que se ajustaron los cambios de la rama y se modificó el historial (de haber sido necesario) se realiza el `git push`.
+- **(Paso no obligatorio)** Antes de hacer push para subir los cambios a un "feature branch" (exista o no) se debería ajustar el historial de cambios (commits) antes de subirlos haciendo: `git rebase -i @{u}` si la versión de git menor a 1.7.6 o `git rebase -i` con una posterior.
+- Luego de que se ajustaron los cambios de la rama y se modificó el historial **(de haber sido necesario)** se realiza el `git push`.
 
 La [Referencia](http://mislav.uniqpath.com/2013/02/merge-vs-rebase/) a estas reglas está aquí.
