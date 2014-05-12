@@ -117,8 +117,6 @@ Para la sección de contenido se deben realizar los siguientes cambios:
 
 * Cambiar **TODAS** las fotos de tablas a su equivalente en markdown.
 
-* En la mitad del post deben poner le cuadro de publicidad agregando solo esto `{% include middle-post-ad.html %}` (ya al crear nuevos posts con jekyll nos incluye esto).
-
 * *(Opcional)* Cambiar el contenido del post de HTML a Markdown. (Lamentablemente al exportar desde Wordpress nos bota el HTML pero se puede colocar el Markdown tal como lo hacemos normalmente, preferible para nuevos posts)
 
 
