@@ -11,6 +11,8 @@ $ brew update
 $ brew upgrade rbenv ruby-build rbenv-gem-rehash
 ```
 
+> Aquí se presentarán los detalles de instalación usando **rbenv** cualquier otro manejador de Ruby funcionará sin problemas.
+
 Si lo quieren instalar:
 ```sh
 $ brew update
