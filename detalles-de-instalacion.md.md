@@ -66,4 +66,13 @@ Luego de que lo tengan instalado:
 $ bundle install
 ```
 
+> Si estas en Yosemite es posible que tengas problemas al hacer `bundle install`, errores relacionados con `libv8`. En dicho caso sigue los siguientes pasos:
+
+>```sh
+$ brew install v8
+$ gem install therubyracer -v 0.12.0
+$ gem install libv8 -v 3.16.14.3 -- --with-system-v8
+$ bundle install
+```
+
 Listo.
