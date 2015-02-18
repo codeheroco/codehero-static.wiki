@@ -40,18 +40,18 @@ o simplemente lean [toda la instalación](https://github.com/sstephenson/rbenv#i
 Primero que nada hacen un clone del proyecto. Todas las dependencias del proyecto se encuentran en el archivo llamado `Gemfile`, por lo tanto necesitamos instalar una gema o librería llamada bundler que también nos pedirá la versión de ruby que este contenga.
 
 ```sh
-$ rbenv install 2.0.0-p481
+$ rbenv install 2.0.0-p598
 ```
 
 Cuando termine de instalar esa versión de ruby la setean como la versión por
-defecto a utilizar en su maquína. En este caso es la versión `2.0.0-p451`
+defecto a utilizar en su maquína. En este caso es la versión `2.0.0-p598`
 ```sh
-$ rbenv global 2.0.0-p481
+$ rbenv global 2.0.0-p598
 ```
 
 Revisan que sea la versión por defecto y listo.
 ```sh
-$ ruby -v # ruby 2.0.0p481 (2014-05-08 revision 45883) [x86_64-darwin13.2.0]
+$ ruby -v # ruby 2.0.0p598 (2014-11-13 revision 48408) [x86_64-darwin14.0.0]
 ```
 
 Continuamos con la instalación del aplicativo y no de ruby.
