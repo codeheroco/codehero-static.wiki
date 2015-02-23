@@ -6,4 +6,4 @@ Una vez que se hayan actualizado los archivos locales de la gema solo debemos co
 $ rake update_tb
 ```
 
-> Antes de realizar el **commit** revisar los cambios que se están haciendo ***meticulosamente*** ya que no deseamos tener un desastre por hacer las vainas a los "coñazos".
+> Antes de realizar el **commit** revisar los cambios que se están haciendo ***meticulosamente*** ya que no deseamos tener un desastre por hacer las cosas a los golpes.
