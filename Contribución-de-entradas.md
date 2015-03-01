@@ -61,7 +61,7 @@ Luego seleccionas la opción **Save**, verificas tus cambios y realizas el *comm
 
 Lamentablemente la opción de **Preview** no funciona correctamente con nuestro blog, por lo que una vez finalizado el commit deberás probarlo en tu equipo antes de hacer la contribución formal.
 
-> Procura tener tu entrada escrita antes de escribirla empezar en Prose, esto con la finalidad de no crear múltiples *commits* relacionados al mismo contenido en el repositorio.
+> Procura tener tu entrada ya escrita antes de llegar a Prose, esto con la finalidad de no crear múltiples *commits* relacionados al mismo contenido en el repositorio.
 
 ### Manual
 
