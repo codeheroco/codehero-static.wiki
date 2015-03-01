@@ -1,5 +1,3 @@
-# Contribución de entradas
-
 ## Preparación
 
 Al igual que con las contribuciones convencionales, primero **debes hacer un fork del proyecto de Github** e [instalar el blog en tu máquina](https://github.com/codeheroco/codehero-static/wiki/detalles-de-instalacion.md) de esta manera podrás probar lo realizado en tu propio equipo y verificar su correcto funcionamiento y visualización antes de realizar la contribución formalmente. 
