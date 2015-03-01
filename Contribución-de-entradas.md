@@ -50,7 +50,7 @@ Accede al [portal del Prose](http://prose.io/), inicia sesión con tu cuenta de 
 
 Haz click en **New File** para crear una entrada nueva.
 
-Se te presentará una interfaz gráfica para que escribas tu entrada sobre las cuales debes cubrir los siguientes puntos:
+Se te presentará una interfaz gráfica para que escribas tu entrada sobre la cual debes cubrir los siguientes puntos:
 
 * Colocarle un título.
 * Escribir entrada en formato [Markdown](https://github.com/codeheroco/codehero-static/issues/new).
@@ -59,9 +59,9 @@ Se te presentará una interfaz gráfica para que escribas tu entrada sobre las c
 
 Luego seleccionas la opción **Save**, verificas tus cambios y realizas el *commit*.
 
-Lamentablemente la opción de **Preview** no funciona correctamente con nuestro blog, por lo que una vez finalizado el commit deberás probarlo en tu equipo antes de hacer la contribución.
+Lamentablemente la opción de **Preview** no funciona correctamente con nuestro blog, por lo que una vez finalizado el commit deberás probarlo en tu equipo antes de hacer la contribución formal.
 
-> Procura tener tu entrada escrita antes de escribirla aquí, esto con la finalidad de no crear múltiples *commits* respecto al contenido en el repositorio.
+> Procura tener tu entrada escrita antes de escribirla empezar en Prose, esto con la finalidad de no crear múltiples *commits* relacionados al mismo contenido en el repositorio.
 
 ### Manual
 
@@ -91,9 +91,9 @@ author_login: <nombre de usuario del autor en el blog>  # tal como en el namelin
 description: <descripción de hasta 155 caracteres de la entrada>
 dificultad: <elegir entre Novato, Aprendiz, Intermedio, Avanzado o Heroe>
 duracion: <numero de minutos que se tardaría un usuario en leer la entrada>
-thumbnail: <URL de la imagen de la entrada>
+thumbnail: <URL de la imagen de la entrada>  # procura que sea de tamaño 200x200.
 categories:
-- comunidad # esta categoría es obligatoria
+- comunidad  # esta categoría es obligatoria
 tags:
 - <etiqueta 1>
 - <etiqueta 2>
@@ -127,3 +127,4 @@ Luego de que hayas culminado y probado exitosamente tu contribución, sube el/lo
 * Al hacer una contribución estas aceptando las [Políticas de Privacidad](http://codehero.co/politica-de-privacidad/) y [Términos y Condiciones](http://codehero.co/terminos-y-condiciones/).
 * No se permite ningún tipo de referencia política, esto es un blog de tecnología y educación.
 * Utiliza el lenguaje adecuado, nada de groserías. 
+
